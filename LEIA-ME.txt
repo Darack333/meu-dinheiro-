@@ -1,0 +1,24 @@
+MEU DINHEIRO - como instalar no celular e no PC
+
+1) USAR NO PC OU CELULAR SEM INSTALAR NADA
+   Abra o arquivo index.html no navegador. Funciona offline.
+   (Os dados ficam salvos no navegador daquele aparelho.)
+
+2) INSTALAR COMO APP (PWA) - recomendado
+   a) Coloque esta pasta em uma hospedagem gratuita com https
+      (GitHub Pages, Netlify Drop ou Cloudflare Pages).
+   b) Abra o endereco no Chrome ou Edge.
+      - PC: icone de instalar na barra de endereco > Instalar.
+      - Android: menu (tres pontos) > Instalar app / Adicionar a tela inicial.
+   O app abre em janela propria, com icone, e funciona offline.
+
+3) GERAR O APK (Android)
+   a) Hospede a pasta (passo 2a).
+   b) Va em pwabuilder.com, cole o endereco do site e escolha
+      Android > Download. Ele gera o pacote com o .apk.
+   c) Para instalar o .apk no celular, permita "instalar apps
+      desconhecidos" nas configuracoes do Android.
+   Alternativa: Android Studio ou Capacitor, usando index.html como base.
+
+Observacao: cada aparelho guarda seus proprios dados. Para levar os
+dados de um aparelho para outro, seria preciso adicionar exportar/importar.
